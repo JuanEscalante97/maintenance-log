@@ -19,5 +19,5 @@ Proyecto desarrollado en Python para registrar mantenimientos de equipos industr
 ## Ejecutar
 
 ```bash
-python src/main.py
+py src/main.py
 ```
